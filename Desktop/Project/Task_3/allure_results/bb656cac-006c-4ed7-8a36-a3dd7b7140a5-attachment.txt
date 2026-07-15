@@ -1,0 +1,7 @@
+REGISTER
+200
+{"success":true,"user":{"email":"3c75db61-cae0-457f-8c26-5401d597ff1f@yandex.ru","name":"Viktoria"},"accessToken":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhNTdlYmUyM2E5MzA4MDAxYjU3ZmY2NyIsImlhdCI6MTc4NDE0NjkxNCwiZXhwIjoxNzg0MTQ4MTE0fQ.o4DWA6BLQVhmvZHKWvH0gGw6pVFcxHyvmybonbNAkLI","refreshToken":"8095bc1025906e996cefdff6061242856f192f6d19f85a595ef60f783156e64f87c1689e74910fb0"}
+
+LOGIN
+200
+{"success":true,"accessToken":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhNTdlYmUyM2E5MzA4MDAxYjU3ZmY2NyIsImlhdCI6MTc4NDE0NjkxNCwiZXhwIjoxNzg0MTQ4MTE0fQ.o4DWA6BLQVhmvZHKWvH0gGw6pVFcxHyvmybonbNAkLI","refreshToken":"ceada1a03cf383f77a887da764aace40f1e0a78ead3d7baabe7257081a6ceabf0d5cfed2a94c5df8","user":{"email":"3c75db61-cae0-457f-8c26-5401d597ff1f@yandex.ru","name":"Viktoria"}}

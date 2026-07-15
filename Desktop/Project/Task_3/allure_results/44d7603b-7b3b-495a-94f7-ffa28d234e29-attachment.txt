@@ -1,0 +1,9 @@
+REGISTER
+200
+{"success":true,"user":{"email":"a2cc8f6b-cfff-4c94-8ea4-84a264b2a02d@yandex.ru","name":"Viktoria"},"accessToken":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhNTdlYmQ1M2E5MzA4MDAxYjU3ZmY1ZiIsImlhdCI6MTc4NDE0NjkwMSwiZXhwIjoxNzg0MTQ4MTAxfQ.VQpweOYUOSLdvP_nmXJqfVNaLsmkHTlxDt9-QLKqhc0","refreshToken":"edb7358ba7655f73fad09c79b45d229b6d190da13d0098860b1182cf2e45af873a89298836fd290f"}
+
+LOGIN
+200
+{"success":true,"accessToken":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhNTdlYmQ1M2E5MzA4MDAxYjU3ZmY1ZiIsImlhdCI6MTc4NDE0NjkwMSwiZXhwIjoxNzg0MTQ4MTAxfQ.VQpweOYUOSLdvP_nmXJqfVNaLsmkHTlxDt9-QLKqhc0","refreshToken":"ac12e9f2c71bbd78141b2d9545842c10a7848e5434a044f6f06d3da1da7f752b2dc557df890c1aab","user":{"email":"a2cc8f6b-cfff-4c94-8ea4-84a264b2a02d@yandex.ru","name":"Viktoria"}}
+
+CURRENT URL: https://qa-stellarburgers.education-services.ru/account
